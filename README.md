@@ -17,6 +17,11 @@ A terminal-based disk usage analyzer for Linux. Explore directories, inspect fil
 3. Run the installer:
 
    ```bash
+   # remove older version
+   rm -rf ~/.local/share/diskusage
+   rm -f ~/.local/bin/diskusage
+
+   # start installation
    cd /tmp
    wget https://github.com/bertman80/diskusage/raw/refs/heads/main/diskusage-0.8.2.zip
    unzip diskusage-0.8.2.zip
