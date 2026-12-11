@@ -25,8 +25,8 @@ A terminal-based disk usage analyzer for Linux. Explore directories, inspect fil
    # start installation
    cd /tmp
    rm diskusage -r -f
-   wget https://github.com/bertman80/diskusage/raw/refs/heads/main/diskusage-0.8.3.zip
-   unzip diskusage-0.8.3.zip
+   wget https://github.com/bertman80/diskusage/raw/refs/heads/main/diskusage-0.8.4.zip
+   unzip diskusage-0.8.4.zip
    cd diskusage
    chmod +x install.sh
    ./install.sh
