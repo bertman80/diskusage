@@ -19,7 +19,7 @@ A terminal-based disk usage analyzer for Linux. Explore directories, inspect fil
    ```bash
    cd /tmp
    wget https://github.com/bertman80/diskusage/raw/refs/heads/main/diskusage-0.8.1.zip
-   unzio diskusage-0.8.1.zip
+   unzip diskusage-0.8.1.zip
    cd diskusage
    chmod +x install.sh
    ./install.sh
