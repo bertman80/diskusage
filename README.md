@@ -8,6 +8,7 @@ A terminal-based disk usage analyzer for Linux. Explore directories, inspect fil
 
 - Linux
 - Python 3.9 or newer
+- python3.13-venv
 - `unzip` (for installing from the release ZIP)
 
 ## Install
