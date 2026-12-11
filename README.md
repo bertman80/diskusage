@@ -1,6 +1,8 @@
-# diskusage
+# Diskusage
 
 A terminal-based disk usage analyzer for Linux. Explore directories, inspect files, find the largest files, search for files, and view disk usage by extension. The scan updates live, and results can be exported to CSV, JSON, or HTML.
+
+<img width="1301" height="284" alt="image" src="https://github.com/user-attachments/assets/201e0c02-b664-4227-8f89-0fcb26430215" />
 
 ## Requirements
 
